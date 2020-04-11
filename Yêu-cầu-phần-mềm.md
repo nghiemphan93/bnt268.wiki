@@ -5,6 +5,11 @@ Welcome to the bnt268 wiki!
 - có 2 mục GIAO và TRẢ
 - GIAO có 2 cột: ĐỒ GIAO (optional) + cân nặng bằng chỉ (optional)
 - TRẢ có 2 cột: ĐỒ TRẢ (muss) + cân nặng bằng chỉ (optional)
+- Roles: DEV, ADMIN và WORKER
+- DEV làm tất cả
+- ADMIN tạo và sửa Order cũng như Transaction
+- WORKER chỉ đọc Order cũng như Transaction
+- DEV và ADMIN có thể tạo User mới
 
 - các Pages: 
          /products, /products/create, /products/edit
@@ -13,7 +18,7 @@ Welcome to the bnt268 wiki!
          users/{userId}/orders/{orderId}/transactions, users/{userId}/orders/{orderId}/transactions/create, users/{userId}/orders/{orderId}/transactions/{transactionId}/edit
 
 - các Entities: 
-         Order (id: string, transactions: Transaction[], createdAt: Date)
+         Order (id: string, transactions: Transaction[], createdAt: Date, comment: string)
          Transaction (id: string, kind: string, details: Details[], weight: number, createdAt: Date)
          Detail: (product: Product, quantity: number)
          Product: (id: string, description: string, price: number, createdAt: Date)
