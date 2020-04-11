@@ -12,6 +12,7 @@ Welcome to the bnt268 wiki!
 - DEV và ADMIN có thể tạo User mới
 
 - các Pages: 
+         /signin
          /products, /products/create, /products/edit
          /users, /users/create, /users/{userId}/edit
          users/{userId}/orders, users/{userId}/orders/create, users/{userId}/orders/{orderId}/edit
