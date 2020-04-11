@@ -15,8 +15,9 @@ Welcome to the bnt268 wiki!
 *          /signin
 *          /products, /products/create, /products/edit
 *          /users, /users/create, /users/{userId}/edit
-*          users/{userId}/orders, users/{userId}/orders/create, users/{userId}/orders/{orderId}/edit
-*          users/{userId}/orders/{orderId}/transactions, users/{userId}/orders/{orderId}/transactions/create, users/{userId}/orders/{orderId}/transactions/{transactionId}/edit
+*          /users/{userId}/orders, users/{userId}/orders/create, users/{userId}/orders/{orderId}/edit
+*          /users/{userId}/orders/{orderId}/transactions, users/{userId}/orders/{orderId}/transactions/create, users/{userId}/orders/{orderId}/transactions/{transactionId}/edit
+*          /users/{userId}/orders/{orderId}/report
 
 - các Entities: 
 *          Order (id: string, transactions: Transaction[], createdAt: Date, comment: string)
