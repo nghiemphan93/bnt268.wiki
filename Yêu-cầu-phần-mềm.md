@@ -12,14 +12,14 @@ Welcome to the bnt268 wiki!
 - DEV và ADMIN có thể tạo User mới
 
 - các Pages: 
-         /signin
-         /products, /products/create, /products/edit
-         /users, /users/create, /users/{userId}/edit
-         users/{userId}/orders, users/{userId}/orders/create, users/{userId}/orders/{orderId}/edit
-         users/{userId}/orders/{orderId}/transactions, users/{userId}/orders/{orderId}/transactions/create, users/{userId}/orders/{orderId}/transactions/{transactionId}/edit
+*          /signin
+*          /products, /products/create, /products/edit
+*          /users, /users/create, /users/{userId}/edit
+*          users/{userId}/orders, users/{userId}/orders/create, users/{userId}/orders/{orderId}/edit
+*          users/{userId}/orders/{orderId}/transactions, users/{userId}/orders/{orderId}/transactions/create, users/{userId}/orders/{orderId}/transactions/{transactionId}/edit
 
 - các Entities: 
-         Order (id: string, transactions: Transaction[], createdAt: Date, comment: string)
-         Transaction (id: string, kind: string, details: Details[], weight: number, createdAt: Date)
-         Detail: (product: Product, quantity: number)
-         Product: (id: string, description: string, price: number, createdAt: Date)
+*          Order (id: string, transactions: Transaction[], createdAt: Date, comment: string)
+*          Transaction (id: string, kind: string, details: Details[], weight: number, createdAt: Date)
+*          Detail: (product: Product, quantity: number)
+*          Product: (id: string, description: string, price: number, createdAt: Date)
