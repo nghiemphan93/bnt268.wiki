@@ -20,7 +20,7 @@ Welcome to the bnt268 wiki!
 *          /users/{userId}/orders/{orderId}/report
 
 - các Entities: 
-*          Order (id: string, transactions: Transaction[], createdAt: Date, comment: string)
+*          Order (id: string, orderName: string, transactions: Transaction[], createdAt: Date, comment: string)
 *          Transaction (id: string, kind: string, details: Details[], weight: number, createdAt: Date)
 *          Detail: (product: Product, quantity: number)
-*          Product: (id: string, description: string, price: number, createdAt: Date)
+*          Product: (id: string, productName: string, price: number, createdAt: Date)
