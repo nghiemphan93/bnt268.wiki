@@ -13,7 +13,7 @@ Welcome to the bnt268 wiki!
 
 - các Pages: 
 *          /signin
-*          /products, /products/create, /products/edit
+*          /products, /products/create, /products/{productId}/edit
 *          /users, /users/create, /users/{userId}/edit
 *          /users/{userId}/orders, users/{userId}/orders/create, users/{userId}/orders/{orderId}/edit
 *          /users/{userId}/orders/{orderId}/orderitems, users/{userId}/orders/{orderId}/orderitems/create, users/{userId}/orders/{orderId}/orderitems/{orderItemId}/edit
