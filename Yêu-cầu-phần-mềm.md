@@ -16,11 +16,11 @@ Welcome to the bnt268 wiki!
 *          /products, /products/create, /products/edit
 *          /users, /users/create, /users/{userId}/edit
 *          /users/{userId}/orders, users/{userId}/orders/create, users/{userId}/orders/{orderId}/edit
-*          /users/{userId}/orders/{orderId}/transactions, users/{userId}/orders/{orderId}/transactions/create, users/{userId}/orders/{orderId}/transactions/{transactionId}/edit
+*          /users/{userId}/orders/{orderId}/orderitems, users/{userId}/orders/{orderId}/orderitems/create, users/{userId}/orders/{orderId}/orderitems/{orderItemId}/edit
 *          /users/{userId}/orders/{orderId}/report
 
 - các Entities: 
-*          Order (id: string, orderName: string, transactions: Transaction[], createdAt: Date, comment: string)
-*          Transaction (id: string, kind: string, details: Details[], weight: number, createdAt: Date)
+*          Order (id: string, orderName: string, orderComment: string, user: User, createdAt: Date)
+*          OrderItem(id: string, kind: string, details: Details[], weight: number, order: Order, createdAt: Date)
 *          Detail: (product: Product, quantity: number)
-*          Product: (id: string, productName: string, price: number, createdAt: Date)
+*          Product: (id: string, productName: string, productPrice: number, createdAt: Date)
