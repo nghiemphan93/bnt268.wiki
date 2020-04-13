@@ -7,8 +7,8 @@ Welcome to the bnt268 wiki!
 - TRẢ có 2 cột: ĐỒ TRẢ (muss) + cân nặng bằng chỉ (optional)
 - Roles: DEV, ADMIN và WORKER
 - DEV làm tất cả
-- ADMIN tạo và sửa Order cũng như Transaction
-- WORKER chỉ đọc Order cũng như Transaction
+- ADMIN tạo và sửa Order cũng như OrderItem
+- WORKER chỉ đọc Order cũng như OrderItem
 - DEV và ADMIN có thể tạo User mới
 
 - các Pages: 
